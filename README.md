@@ -54,34 +54,102 @@ Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal 
 
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+Escolhi estruturar uma rotina de análise de pesquisas de satisfação de clientes, uma atividade relacionada à minha experiência profissional em Customer Experience e Voice of Customer.
+
+O objetivo é utilizar a IA para identificar padrões nos feedbacks, compreender os principais motivos de insatisfação e priorizar oportunidades de melhoria, reduzindo o esforço manual de análise.
+
+Para testar a solução, desenvolvi uma base simulada com 50 avaliações de clientes de diferentes segmentos, preservando a confidencialidade de informações reais.
 
 ### Meus Atalhos
 
 _Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
 
-```text
-Cole aqui o seu primeiro atalho, já adaptado.
-```
+```Quero pesquisar metodologias de Voice of Customer (VoC) para identificar as melhores práticas de análise de pesquisas de satisfação e classificação de feedbacks de clientes.
 
-```text
-Cole aqui o seu segundo atalho, já adaptado.
-```
+1. Explique o tema de forma clara.
+2. Separe fatos, interpretações e pontos ainda incertos.
+3. Quando a resposta depender de informação externa ou atual, busque e apresente fontes.
+4. Mostre quais evidências sustentam as principais afirmações.
+5. Sinalize divergências entre fontes quando existirem.
+6. Ao final, resuma o que está bem sustentado e o que ainda precisa ser verificado.
+
+Formato desejado: resumo e tabela comparativa.```
+
+```Quero comparar a comunicação proativa, a capacitação de clientes e a revisão de processos operacionais.
+
+Meu objetivo é: identificar qual iniciativa deve ser priorizada para melhorar a experiência do cliente, considerando os feedbacks da pesquisa de satisfação anexada.
+
+Use estes critérios:
+1. Frequência dos motivos de insatisfação.
+2. Impacto na experiência do cliente.
+3. Potencial de prevenção de problemas e redução de contatos recorrentes.
+4. Esforço de implementação.
+
+Para cada opção:
+- apresente evidências relevantes;
+- destaque benefícios;
+- destaque riscos ou limitações;
+- sinalize quando faltar informação.
+
+Ao final, faça uma comparação clara e indique qual opção parece mais adequada com base nos critérios definidos.
+
+Não tome a decisão por mim. Mostre o raciocínio e os dados para que eu possa decidir.```
 
 ### Minha Delegação
 
 ```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
-```
+Objetivo
+
+Analisar a pesquisa de satisfação de clientes, identificar os principais motivos de insatisfação e satisfação, e recomendar oportunidades de melhoria na experiência do cliente.
+
+Contexto
+
+A análise faz parte de uma rotina de CX, com foco na identificação de padrões, prevenção de problemas e melhoria contínua da jornada do cliente.
+
+Recursos
+- Planilha com 50 avaliações de clientes.
+- Atalhos de pesquisa e comparação desenvolvidos anteriormente.
+Limites
+- Não invente informações nem altere os dados originais.
+- Diferencie fatos, interpretações e hipóteses.
+- Sinalize informações insuficientes.
+- Não execute ações externas sem minha autorização.
+
+Critérios de sucesso
+
+Entregar um relatório contendo:
+- Indicadores de satisfação.
+- Classificação dos feedbacks.
+- Principais elogios, críticas e sugestões.
+- Motivos de insatisfação e suas frequências.
+- Oportunidades de melhoria priorizadas.
+- Recomendações e indicadores de acompanhamento.
+Antes de iniciar a tarefa, apresente seu plano de execução e aguarde minha aprovação.```
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+_<img width="818" height="472" alt="image" src="https://github.com/user-attachments/assets/b669141a-82b6-4698-a307-f12ee5b2d134" />
+
+Ajustes
+- Apresente as fórmulas utilizadas no cálculo dos indicadores de satisfação.
+- Não classifique avaliações sem comentário como neutras e diferencie o volume de avaliações do volume de menções.
+- Considere também novas oportunidades de melhoria identificadas durante a análise, sem se limitar às três iniciativas propostas anteriormente.
+Pode iniciar a execução conforme o plano apresentado, considerando esses ajustes._
 
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+_<img width="839" height="473" alt="image" src="https://github.com/user-attachments/assets/9bfa8613-7070-476a-926f-5c9ecb32d2a3" />
+<img width="817" height="375" alt="image" src="https://github.com/user-attachments/assets/c49a1dea-8839-484a-b280-10f9262a682c" />
+<img width="782" height="452" alt="image" src="https://github.com/user-attachments/assets/882f3f9e-0894-4bce-a0a0-de6e71577a2d" />
+<img width="829" height="462" alt="image" src="https://github.com/user-attachments/assets/0a922724-475c-405b-9d9c-1c9437ac7464" />
+<img width="802" height="467" alt="image" src="https://github.com/user-attachments/assets/cc60a61f-8e05-42f9-b648-53dc81a68bf7" />
+
+Para validar, utilizei a planilha base, considerando a coerência dos cálculos, a relação entre os feedbacks e as conclusões apresentadas, além da distinção entre fatos, interpretações e hipóteses, analisando os comentários._
 
 ### Como Foi para Você
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+_Como profissional de Customer Experience, já tenho familiaridade com a análise de pesquisas de satisfação e a identificação de oportunidades de melhoria. O desafio me permitiu explorar como a IA pode otimizar essas atividades e reduzir o esforço manual.
+
+Um dos principais aprendizados foi entender que delegar uma tarefa vai além de escrever um bom prompt. É necessário fornecer contexto, estabelecer limites, acompanhar a execução e validar os resultados.
+
+Vejo potencial para aplicar esse processo em diferentes segmentos e evoluí-lo para uma rotina automatizada de CX, mantendo a supervisão e a qualidade das análises._
