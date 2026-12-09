@@ -46,6 +46,7 @@ Você não precisa instalar nada nem saber programar. Tudo acontece no navegador
 
 ---
 
+
 ## Minha Entrega
 
 Na sua cópia, abra este README, clique no lápis (**Edit this file**) e role até aqui. Troque cada frase em itálico pelo que você fez e cole o texto dentro dos blocos já prontos. Para pôr um print, é só colar a imagem com Ctrl+V. No fim, clique em **Commit changes**.
@@ -64,7 +65,8 @@ Para testar a solução, desenvolvi uma base simulada com 50 avaliações de cli
 
 _Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
 
-```Quero pesquisar metodologias de Voice of Customer (VoC) para identificar as melhores práticas de análise de pesquisas de satisfação e classificação de feedbacks de clientes.
+```text
+Quero pesquisar metodologias de Voice of Customer (VoC) para identificar as melhores práticas de análise de pesquisas de satisfação e classificação de feedbacks de clientes.
 
 1. Explique o tema de forma clara.
 2. Separe fatos, interpretações e pontos ainda incertos.
@@ -73,9 +75,11 @@ _Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada 
 5. Sinalize divergências entre fontes quando existirem.
 6. Ao final, resuma o que está bem sustentado e o que ainda precisa ser verificado.
 
-Formato desejado: resumo e tabela comparativa.```
+Formato desejado: resumo e tabela comparativa.
+```
 
-```Quero comparar a comunicação proativa, a capacitação de clientes e a revisão de processos operacionais.
+```text
+Quero comparar a comunicação proativa, a capacitação de clientes e a revisão de processos operacionais.
 
 Meu objetivo é: identificar qual iniciativa deve ser priorizada para melhorar a experiência do cliente, considerando os feedbacks da pesquisa de satisfação anexada.
 
@@ -93,7 +97,8 @@ Para cada opção:
 
 Ao final, faça uma comparação clara e indique qual opção parece mais adequada com base nos critérios definidos.
 
-Não tome a decisão por mim. Mostre o raciocínio e os dados para que eu possa decidir.```
+Não tome a decisão por mim. Mostre o raciocínio e os dados para que eu possa decidir.
+```
 
 ### Minha Delegação
 
@@ -107,9 +112,12 @@ Contexto
 A análise faz parte de uma rotina de CX, com foco na identificação de padrões, prevenção de problemas e melhoria contínua da jornada do cliente.
 
 Recursos
+
 - Planilha com 50 avaliações de clientes.
 - Atalhos de pesquisa e comparação desenvolvidos anteriormente.
+
 Limites
+
 - Não invente informações nem altere os dados originais.
 - Diferencie fatos, interpretações e hipóteses.
 - Sinalize informações insuficientes.
@@ -124,32 +132,40 @@ Entregar um relatório contendo:
 - Motivos de insatisfação e suas frequências.
 - Oportunidades de melhoria priorizadas.
 - Recomendações e indicadores de acompanhamento.
-Antes de iniciar a tarefa, apresente seu plano de execução e aguarde minha aprovação.```
+
+Antes de iniciar a tarefa, apresente seu plano de execução e aguarde minha aprovação.
+```
 
 ### O Plano da IA
 
-_<img width="818" height="472" alt="image" src="https://github.com/user-attachments/assets/b669141a-82b6-4698-a307-f12ee5b2d134" />
+<img width="818" height="472" alt="image" src="https://github.com/user-attachments/assets/b669141a-82b6-4698-a307-f12ee5b2d134" />
 
-Ajustes
+**Ajustes**
+
 - Apresente as fórmulas utilizadas no cálculo dos indicadores de satisfação.
 - Não classifique avaliações sem comentário como neutras e diferencie o volume de avaliações do volume de menções.
 - Considere também novas oportunidades de melhoria identificadas durante a análise, sem se limitar às três iniciativas propostas anteriormente.
-Pode iniciar a execução conforme o plano apresentado, considerando esses ajustes._
+
+Pode iniciar a execução conforme o plano apresentado, considerando esses ajustes.
 
 ### O Resultado
 
-_<img width="839" height="473" alt="image" src="https://github.com/user-attachments/assets/9bfa8613-7070-476a-926f-5c9ecb32d2a3" />
+<img width="839" height="473" alt="image" src="https://github.com/user-attachments/assets/9bfa8613-7070-476a-926f-5c9ecb32d2a3" />
+
 <img width="817" height="375" alt="image" src="https://github.com/user-attachments/assets/c49a1dea-8839-484a-b280-10f9262a682c" />
+
 <img width="782" height="452" alt="image" src="https://github.com/user-attachments/assets/882f3f9e-0894-4bce-a0a0-de6e71577a2d" />
+
 <img width="829" height="462" alt="image" src="https://github.com/user-attachments/assets/0a922724-475c-405b-9d9c-1c9437ac7464" />
+
 <img width="802" height="467" alt="image" src="https://github.com/user-attachments/assets/cc60a61f-8e05-42f9-b648-53dc81a68bf7" />
 
-Para validar, utilizei a planilha base, considerando a coerência dos cálculos, a relação entre os feedbacks e as conclusões apresentadas, além da distinção entre fatos, interpretações e hipóteses, analisando os comentários._
+Para validar, utilizei a planilha base, considerando a coerência dos cálculos, a relação entre os feedbacks e as conclusões apresentadas, além da distinção entre fatos, interpretações e hipóteses, analisando os comentários.
 
 ### Como Foi para Você
 
-_Como profissional de Customer Experience, já tenho familiaridade com a análise de pesquisas de satisfação e a identificação de oportunidades de melhoria. O desafio me permitiu explorar como a IA pode otimizar essas atividades e reduzir o esforço manual.
+Como profissional de Customer Experience, já tenho familiaridade com a análise de pesquisas de satisfação e a identificação de oportunidades de melhoria. O desafio me permitiu explorar como a IA pode otimizar essas atividades e reduzir o esforço manual.
 
 Um dos principais aprendizados foi entender que delegar uma tarefa vai além de escrever um bom prompt. É necessário fornecer contexto, estabelecer limites, acompanhar a execução e validar os resultados.
 
-Vejo potencial para aplicar esse processo em diferentes segmentos e evoluí-lo para uma rotina automatizada de CX, mantendo a supervisão e a qualidade das análises._
+Vejo potencial para aplicar esse processo em diferentes segmentos e evoluí-lo para uma rotina automatizada de CX, mantendo a supervisão e a qualidade das análises.
