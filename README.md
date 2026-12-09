@@ -55,7 +55,7 @@ Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal 
 
 ### Minha Tarefa Real
 
-Escolhi estruturar uma rotina de análise de pesquisas de satisfação de clientes, uma atividade relacionada à minha experiência profissional em Customer Experience e Voice of Customer.
+Escolhi estruturar uma análise de pesquisas de satisfação de clientes, uma atividade relacionada à minha experiência profissional em Customer Experience e Voice of Customer.
 
 O objetivo é utilizar a IA para identificar padrões nos feedbacks, compreender os principais motivos de insatisfação e priorizar oportunidades de melhoria, reduzindo o esforço manual de análise.
 
